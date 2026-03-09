@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Ink & Fold Studio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600&family=Pacifico&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+font-family:'Quicksand',sans-serif;
+background:#f3e9e2;
+margin:0;
+text-align:center;
+color:#4a3f35;
+}
+
+header{
+background:#7a5c49;
+color:white;
+padding:40px;
+border-bottom-left-radius:40px;
+border-bottom-right-radius:40px;
+}
+
+h1{
+font-family:'Pacifico',cursive;
+font-size:42px;
+margin:0;
+}
+
+nav{
+margin-top:20px;
+}
+
+nav a{
+background:#d8c3b4;
+padding:10px 18px;
+margin:5px;
+border-radius:20px;
+text-decoration:none;
+color:#4a3f35;
+font-weight:600;
+}
+
+section{
+background:white;
+margin:40px auto;
+padding:30px;
+width:85%;
+max-width:900px;
+border-radius:25px;
+box-shadow:0 6px 15px rgba(0,0,0,0.1);
+}
+
+.products{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+}
+
+.product{
+background:#faf6f2;
+padding:15px;
+border-radius:20px;
+}
+
+.product img{
+width:100%;
+border-radius:15px;
+}
+
+.button{
+background:#7a5c49;
+color:white;
+padding:10px 20px;
+border-radius:20px;
+display:inline-block;
+margin-top:10px;
+cursor:pointer;
+text-decoration:none;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+gap:10px;
+}
+
+.gallery img{
+width:100%;
+border-radius:20px;
+}
+
+details{
+background:#faf6f2;
+margin:10px 0;
+padding:10px;
+border-radius:15px;
+}
+
+input,select,textarea{
+width:80%;
+padding:10px;
+margin:10px;
+border-radius:10px;
+border:1px solid #ccc;
+font-family:'Quicksand',sans-serif;
+}
+
+footer{
+margin:40px;
+color:#7a5c49;
+}
+
+.instructions{
+background:#faf6f2;
+padding:20px;
+border-radius:20px;
+margin-bottom:20px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>Ink & Fold Studio</h1>
+<p>Handmade cards created with care</p>
+
+<nav>
+<a href="#products">Products</a>
+<a href="#gallery">Gallery</a>
+<a href="#about">About</a>
+<a href="#order">Order</a>
+<a href="#faq">FAQ</a>
+</nav>
+
+</header>
+
+
+<section id="products">
+
+<h2>Our Cards</h2>
+
+<div class="products">
+
+<div class="product">
+
+<img src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48">
+
+<h3>Pre-Made Handmade Card</h3>
+
+<p>Beautiful ready-made handmade cards.</p>
+
+<p><b>£2.50</b></p>
+
+<div class="button" onclick="buy('premade')">Buy Now</div>
+
+</div>
+
+
+<div class="product">
+
+<img src="https://images.unsplash.com/photo-1511988617509-a57c8a288659">
+
+<h3>Personalised Text Card</h3>
+
+<p>Add your own short message.</p>
+
+<p><b>£3</b></p>
+
+<div class="button" onclick="buy('text')">Buy Now</div>
+
+</div>
+
+
+<div class="product">
+
+<img src="https://images.unsplash.com/photo-1505576399279-565b52d4ac71">
+
+<h3>Personalised Drawing Card</h3>
+
+<p>A custom drawing and message.</p>
+
+<p><b>£4</b></p>
+
+<div class="button" onclick="buy('drawing')">Buy Now</div>
+
+</div>
+
+
+<div class="product">
+
+<img src="https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8">
+
+<h3>Premium Pack</h3>
+
+<p>Choose any 5 cards and only pay delivery once.</p>
+
+<p><b>£15</b></p>
+
+<div class="button" onclick="buy('premium')">Buy Now</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<section id="gallery">
+
+<h2>Gallery</h2>
+
+<div class="gallery">
+
+<img src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48">
+<img src="https://images.unsplash.com/photo-1511988617509-a57c8a288659">
+<img src="https://images.unsplash.com/photo-1505576399279-565b52d4ac71">
+<img src="https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8">
+
+</div>
+
+</section>
+
+
+<section id="about">
+
+<h2>About</h2>
+
+<p>
+Ink & Fold Studio was started by a young creator from London who has always loved making art and handmade cards.
+</p>
+
+<p>
+What began as drawing and folding paper for friends and family turned into a small project to share creativity with others.
+</p>
+
+<p>
+Each card is handmade with care and designed to bring joy to the person receiving it.
+</p>
+
+</section>
+
+
+<section id="order">
+
+<h2>Order a Card</h2>
+
+<div class="instructions">
+
+<h3>How to Order</h3>
+
+<p>1️⃣ Choose the type of card you would like.</p>
+
+<p>2️⃣ Fill in the card details such as message or drawing request.</p>
+
+<p>3️⃣ Click <b>Send Order</b> to send the order details by email.</p>
+
+<p>4️⃣ Then click <b>Proceed to PayPal</b> to complete the payment.</p>
+
+<p>Your handmade card will be prepared once both steps are completed.</p>
+
+</div>
+
+
+<form action="mailto:25mwilson@saintcecilias.london" method="post" enctype="text/plain">
+
+<select id="product" name="Product" onchange="updateFields()">
+
+<option value="">Choose a product</option>
+
+<option value="premade">Pre-Made Card</option>
+<option value="text">Personalised Text Card</option>
+<option value="drawing">Personalised Drawing Card</option>
+<option value="premium">Premium Pack</option>
+
+</select>
+
+
+<div id="occasionBox" style="display:none">
+
+<select name="Occasion">
+
+<option>Happy Birthday</option>
+<option>Get Well Soon</option>
+<option>Congratulations</option>
+<option>See You Soon</option>
+
+</select>
+
+</div>
+
+
+<div id="messageBox" style="display:none">
+
+<textarea name="Message" placeholder="Write your message"></textarea>
+
+</div>
+
+
+<div id="drawingBox" style="display:none">
+
+<textarea name="Drawing request" placeholder="Describe the drawing you'd like"></textarea>
+
+</div>
+
+
+<div id="premiumBox" style="display:none">
+
+<details>
+<summary>Card 1</summary>
+<select name="Card1">
+<option>Pre-Made</option>
+<option>Text Card</option>
+<option>Drawing Card</option>
+</select>
+</details>
+
+<details>
+<summary>Card 2</summary>
+<select name="Card2">
+<option>Pre-Made</option>
+<option>Text Card</option>
+<option>Drawing Card</option>
+</select>
+</details>
+
+<details>
+<summary>Card 3</summary>
+<select name="Card3">
+<option>Pre-Made</option>
+<option>Text Card</option>
+<option>Drawing Card</option>
+</select>
+</details>
+
+<details>
+<summary>Card 4</summary>
+<select name="Card4">
+<option>Pre-Made</option>
+<option>Text Card</option>
+<option>Drawing Card</option>
+</select>
+</details>
+
+<details>
+<summary>Card 5</summary>
+<select name="Card5">
+<option>Pre-Made</option>
+<option>Text Card</option>
+<option>Drawing Card</option>
+</select>
+</details>
+
+</div>
+
+
+<input type="email" name="CustomerEmail" placeholder="Your email">
+
+<br>
+
+<button class="button" type="submit">Send Order</button>
+
+<br><br>
+
+<a class="button" href="https://paypal.me/" target="_blank">Proceed to PayPal</a>
+
+</form>
+
+</section>
+
+
+<section id="faq">
+
+<h2>FAQs</h2>
+
+<details>
+<summary>How long does delivery take?</summary>
+<p>Cards are usually prepared within a few days and posted shortly after.</p>
+</details>
+
+<details>
+<summary>Why buy the Premium Pack?</summary>
+<p>You can choose any 5 cards and only pay delivery once, saving money.</p>
+</details>
+
+<details>
+<summary>Are drawings handmade?</summary>
+<p>Yes, each drawing card is created specifically for the customer.</p>
+</details>
+
+</section>
+
+
+<footer>
+
+<p>© Ink & Fold Studio</p>
+
+</footer>
+
+
+<script>
+
+function buy(product){
+document.getElementById("product").value=product
+updateFields()
+document.getElementById("order").scrollIntoView()
+}
+
+function updateFields(){
+
+var p=document.getElementById("product").value
+
+document.getElementById("occasionBox").style.display=(p=="premade")?"block":"none"
+
+document.getElementById("messageBox").style.display=(p=="text"||p=="drawing")?"block":"none"
+
+document.getElementById("drawingBox").style.display=(p=="drawing")?"block":"none"
+
+document.getElementById("premiumBox").style.display=(p=="premium")?"block":"none"
+
+}
+
+</script>
+
+</body>
+</html>
